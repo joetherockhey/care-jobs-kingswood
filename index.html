@@ -27,7 +27,6 @@
   .logo { flex: 0 0 120px; height: 72px; display: flex; align-items: center; justify-content: center;
     background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 8px; }
   .logo img { max-width: 100%; max-height: 100%; }
-  .logo.dark { background: #2b2b2b; }
   .num { color: var(--soft); font-size: .9rem; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; }
   .job h3 { font-size: 1.25rem; line-height: 1.25; margin: 2px 0; }
   .who { color: var(--soft); }
@@ -35,9 +34,10 @@
   .facts li { background: var(--tag); border-radius: 999px; padding: 4px 12px; font-size: .95rem; }
   .quote { border-left: 4px solid var(--accent); background: var(--tag); padding: 10px 14px;
     border-radius: 0 10px 10px 0; margin: 0 0 14px; font-style: italic; }
-  .job h4 { font-size: 1rem; margin: 14px 0 4px; }
+  .job h4 { font-size: 1rem; margin: 16px 0 4px; }
   .job ul { margin: 0; padding-left: 22px; }
-  .note { background: var(--warn); border-radius: 10px; padding: 10px 14px; margin-top: 12px; font-size: .95rem; }
+  .job li { margin-bottom: 3px; }
+  .note { background: var(--warn); border-radius: 10px; padding: 10px 14px; margin-top: 14px; font-size: .95rem; }
   .btn { display: block; text-align: center; background: var(--accent); color: #fff; text-decoration: none;
     font-weight: 700; font-size: 1.1rem; padding: 14px 18px; border-radius: 12px; margin-top: 16px; }
   .btn:hover, .btn:focus { background: var(--accent-dark); }
@@ -50,19 +50,19 @@
 <body>
 <main>
 
-<p class="num">Checked 7 December 2026</p>
-<h1>10 care jobs that will train you</h1>
-<p class="intro">These are hands-on jobs looking after older people, in nursing homes or in people's own homes. Every one of them says you don't need experience, or they'll train you while you work, and some pay you to get your Certificate III.</p>
-<p>They're listed <strong>closest to Kingswood first</strong>. Tap the green button on any job to read the full ad and apply.</p>
+<p class="num">Updated 7 December 2026 · every job checked and still open</p>
+<h1>Care jobs that will train you</h1>
+<p class="intro">These are hands-on jobs looking after older people, either in a nursing home or in their own homes. None of them make a Cert III or experience a must, and several will train you while you work.</p>
+<p>The <strong>closest to Kingswood are at the top</strong>. Tap the green button on any job to see the full ad and apply.</p>
 
 <div class="box">
   <strong>Good to know</strong>
   <ul>
-    <li><strong>Cert III</strong> (Certificate III in Individual Support) is the usual carer qualification. You don't need it for these jobs. Several will help you get it, or pay you while you study.</li>
-    <li><strong>Home care</strong> means visiting older people at their homes. You'll nearly always need a <strong>driver's licence and your own car</strong>. Most pay you for the kilometres.</li>
-    <li><strong>Residential / care home</strong> means working in a nursing home. You usually don't need a car.</li>
-    <li>Almost every job asks for a <strong>police check</strong> and often a <strong>First Aid / CPR</strong> course. The employer will tell you how to get these, so don't let them stop you applying.</li>
-    <li>Jobs fill fast. If a link says the job has closed, search the job title and company name on <a href="https://www.seek.com.au">Seek</a>. They often post it again.</li>
+    <li><strong>Cert III</strong> (Certificate III in Individual Support) is the usual carer qualification. These jobs don't require it, and some will help you get it.</li>
+    <li><strong>Home care</strong> means visiting older people at their homes. You'll need a <strong>driver's licence and your own car</strong>, and they pay you for the kilometres.</li>
+    <li><strong>Residential care</strong> means working in a nursing home, so you don't need a car.</li>
+    <li>Almost every job asks for a <strong>police check</strong>. Some also want a <strong>First Aid / CPR</strong> certificate (a one-day course). The employer will tell you how to get these, so don't let them stop you applying.</li>
+    <li>If a link says the job has closed, search the job title and company on <a href="https://www.seek.com.au">Seek</a>. They often post it again.</li>
   </ul>
 </div>
 
@@ -71,157 +71,252 @@
 <article class="job">
   <div class="head">
     <div class="logo"><img src="logos/rsl.png" alt="RSL LifeCare logo"></div>
-    <div><div class="num">Job 1</div><h3>Carer</h3><div class="who">RSL LifeCare · Penrith</div></div>
+    <div><div class="num">Job 1 · Nursing home</div><h3>Carer – Residential Care</h3><div class="who">RSL LifeCare · Penrith</div></div>
   </div>
-  <ul class="facts"><li>📍 Penrith, about 5 km</li><li>Part time</li><li>Pay: ask them</li></ul>
-  <p class="quote">"No experience required."</p>
+  <ul class="facts"><li>📍 Penrith, about 5 km</li><li>Casual / part time</li><li>No car needed</li><li>Pay: "competitive", ask them</li></ul>
+  <p class="quote">"No experience required." Qualifications or work experience are listed only as "beneficial".</p>
+  <h4>About the job</h4>
+  <p>RSL LifeCare runs aged care homes for veterans and other older people, and has been doing it for over 100 years. You'd work as a carer in their Penrith home.</p>
   <h4>What you'd do</h4>
-  <p>Personal care and support for veterans and other older people.</p>
+  <ul>
+    <li>Help residents with personal care, working with them and their families</li>
+    <li>Follow each resident's care plan</li>
+    <li>Encourage residents to stay active and do the things they enjoy</li>
+    <li>Work closely with the rest of the care team</li>
+  </ul>
+  <h4>Perks</h4>
+  <ul>
+    <li>Salary packaging: up to $15,900 a year tax-free</li>
+    <li>Discounts at about 700 shops</li>
+    <li>17.5% leave loading</li>
+    <li>Chances to move up or across to other RSL LifeCare homes</li>
+  </ul>
   <h4>What you'll need</h4>
-  <ul><li>A police check or NDIS check</li><li>A caring nature and to work well in a team</li></ul>
+  <ul>
+    <li>A police check or NDIS check before you start</li>
+    <li>The right to work in Australia</li>
+    <li>Good communication, and being comfortable using a phone or tablet at work</li>
+  </ul>
   <a class="btn" href="https://au.jora.com/job/Carer-f531c60061683c8f0e949ce91834b180" target="_blank" rel="noopener">Read the full ad &amp; apply →</a>
+  <p class="small">On that page, tap "Apply on company site".</p>
 </article>
 
 <article class="job">
   <div class="head">
-    <div class="logo"><img src="logos/hammondcare.svg" alt="HammondCare logo"></div>
-    <div><div class="num">Job 2</div><h3>Specialised Carer – Home Care</h3><div class="who">HammondCare · Penrith, Nepean &amp; Blue Mountains</div></div>
+    <div class="logo"><img src="logos/australianunity.jpg" alt="Australian Unity logo"></div>
+    <div><div class="num">Job 2 · Home care</div><h3>Home Care Support Worker</h3><div class="who">Australian Unity · Penrith</div></div>
   </div>
-  <ul class="facts"><li>📍 Penrith area, about 5 km</li><li>Casual</li><li>Car paid 99c/km + travel time</li></ul>
-  <p class="quote">"No experience necessary … If you have the right attitude, we will train you up."</p>
+  <ul class="facts"><li>📍 Penrith, Kingswood &amp; nearby, about 3 km</li><li>Part time or casual</li><li>$32.61 – $36.59/hr</li><li>+ 12% super, 92c/km, paid travel time</li></ul>
+  <p class="quote">"4 weeks paid training" and "a fully supported and paid induction program".</p>
+  <h4>About the job</h4>
+  <p>You'd visit older people at home around Penrith, Cranebrook, Jordan Springs, Werrington, <strong>Kingswood</strong>, Caddens, South Penrith, Regentville, Glenmore Park, St Marys, Leonay, Emu Plains, Lapstone and Emu Heights. That's right on your doorstep. The roster is steady, and extra hours are available.</p>
   <h4>What you'd do</h4>
-  <p>Visit older people in their own homes and help with everyday care: showering, dressing, meals and staying independent.</p>
+  <ul>
+    <li>Help around the house: cleaning, laundry, cooking meals</li>
+    <li>Drive clients to appointments and outings</li>
+    <li>Personal care: showering, toileting, helping them eat</li>
+    <li>Keep an eye on how clients are going and work safely</li>
+  </ul>
+  <h4>Hours</h4>
+  <p>Monday to Friday.</p>
+  <h4>Perks</h4>
+  <ul>
+    <li>A work smartphone and uniform</li>
+    <li>Fitness Passport (cheap gym and pool membership)</li>
+    <li>Extra paid leave and parenting benefits</li>
+  </ul>
   <h4>What you'll need</h4>
-  <ul><li>Driver's licence and your own car</li><li>Police check</li></ul>
-  <a class="btn" href="https://au.jobsora.com/job-53325181428" target="_blank" rel="noopener">Read the full ad &amp; apply →</a>
-  <a class="btn alt" href="https://careers.hammond.com.au/home-care" target="_blank" rel="noopener">See all HammondCare home care jobs</a>
+  <ul>
+    <li>A driver's licence and your own reliable car with comprehensive insurance</li>
+    <li>Availability Monday to Friday</li>
+  </ul>
+  <p class="note">The ad's headline asks for "experienced" workers, but it doesn't list experience or a Cert III as a must, and the pay starts at a lower rate for people with less experience. It's worth applying and asking whether they take beginners.</p>
+  <a class="btn" href="https://au.seek.com/job/96018345" target="_blank" rel="noopener">Read the full ad &amp; apply →</a>
 </article>
 
 <article class="job">
   <div class="head">
     <div class="logo"><img src="logos/wesley.svg" alt="Wesley Mission logo"></div>
-    <div><div class="num">Job 3</div><h3>Community Aged Care Support Worker</h3><div class="who">Wesley Mission · Penrith area</div></div>
+    <div><div class="num">Job 3 · Home care</div><h3>Community Aged Care Support Worker</h3><div class="who">Wesley Mission · Penrith area</div></div>
   </div>
-  <ul class="facts"><li>📍 Penrith area, about 5 km</li><li>Casual or permanent</li><li>Up to $36.23/hr + travel paid</li></ul>
+  <ul class="facts"><li>📍 Penrith area, about 5 km</li><li>Casual or permanent</li><li>Up to $36.23/hr</li><li>+ travel time &amp; km paid</li></ul>
   <p class="quote">"Previous experience in Aged Care is a plus, but not required – we'll train you!"</p>
+  <h4>About the job</h4>
+  <p>Wesley Mission is a large Christian charity. They have home care jobs across Penrith, Blacktown, the Hills, Parramatta and Holroyd, and the ad says "just let us know where you are", so you can ask for work near Kingswood.</p>
   <h4>What you'd do</h4>
-  <p>Visit older people at home and help with personal care, keep them company, and help with daily tasks.</p>
+  <ul>
+    <li>Visit older people in their homes</li>
+    <li>Help with personal care</li>
+    <li>Keep them company</li>
+    <li>Help with everyday jobs, and make sure they're safe and comfortable</li>
+  </ul>
+  <h4>Perks</h4>
+  <ul>
+    <li>Kilometres and travel time paid</li>
+    <li>Fitness Passport</li>
+    <li>Salary packaging</li>
+    <li>Ongoing training</li>
+  </ul>
   <h4>What you'll need</h4>
-  <ul><li>Driver's licence and a reliable car</li><li>Working with Children Check</li></ul>
-  <p class="note">The ad also lists a Cert III under "what we're looking for", so it's worth asking whether they'll take you on while you study for it.</p>
+  <ul>
+    <li>A driver's licence and a reliable car</li>
+    <li>A Working with Children Check</li>
+    <li>To agree to their Christian values and code of conduct</li>
+  </ul>
+  <p class="note">The ad also lists a Cert III under "what we're looking for". Since it also says they'll train you, ask whether they'll take you on while you study for it.</p>
   <a class="btn" href="https://au.seek.com/job/96219355" target="_blank" rel="noopener">Read the full ad &amp; apply →</a>
+  <p class="small">Quick apply on Seek. It asks one question, about your right to work in Australia.</p>
 </article>
 
 <article class="job">
   <div class="head">
     <div class="logo"><img src="logos/silverchain.png" alt="Silverchain logo"></div>
-    <div><div class="num">Job 4</div><h3>Home Care Worker</h3><div class="who">Silverchain · Springwood (Blue Mountains)</div></div>
+    <div><div class="num">Job 4 · Home care</div><h3>Home Care Worker</h3><div class="who">Silverchain · Springwood (Lower Blue Mountains)</div></div>
   </div>
-  <ul class="facts"><li>📍 Springwood, about 20 km</li><li>Casual</li><li>$43.03/hr + super + km paid</li></ul>
-  <p class="quote">"An interest in community care or aged care (experience preferred but not essential)."</p>
+  <ul class="facts"><li>📍 Springwood, about 20 km</li><li>Casual</li><li>$43.03/hr</li><li>+ super + km paid</li></ul>
+  <p class="quote">"Experience preferred but not essential." They'll pay for you to get your Cert III later.</p>
+  <h4>About the job</h4>
+  <p>Silverchain is a not-for-profit that has done home care for over 130 years. This job is mostly about helping older people keep their homes running, so it's a gentle way to start.</p>
   <h4>What you'd do</h4>
-  <p>Mostly helping older people at home with household jobs such as cleaning and tidying, so they can keep living in their own place. Silverchain pays for you to do the Cert III later if you want it.</p>
+  <ul>
+    <li>Housework: making beds, cleaning, mopping and vacuuming</li>
+    <li>Washing, folding and ironing</li>
+    <li>Cooking meals and doing the grocery shopping</li>
+    <li>Keeping clients company and driving them to activities</li>
+    <li>Giving family carers a break</li>
+  </ul>
+  <h4>Training &amp; perks</h4>
+  <ul>
+    <li>A fast-track program to get your Cert III</li>
+    <li>First Aid and CPR courses paid for</li>
+    <li>Salary packaging: up to $18,550 a year tax-free</li>
+  </ul>
   <h4>What you'll need</h4>
-  <ul><li>Driver's licence and an insured, roadworthy car</li></ul>
+  <ul>
+    <li>A driver's licence and your own insured, roadworthy car</li>
+    <li>A police check, a statutory declaration and a right-to-work check before you start</li>
+    <li>A short physical check that you can do the work</li>
+  </ul>
   <a class="btn" href="https://au.seek.com/job/96219958" target="_blank" rel="noopener">Read the full ad &amp; apply →</a>
+  <p class="small">Apply through the button. They don't accept emailed applications.</p>
 </article>
 
-<h2>A drive away</h2>
+<h2>Further away, but good for beginners</h2>
 
 <article class="job">
   <div class="head">
     <div class="logo"><img src="logos/baptistcare.png" alt="BaptistCare logo"></div>
-    <div><div class="num">Job 5</div><h3>Care Worker</h3><div class="who">BaptistCare · Narellan, Camden &amp; Campbelltown</div></div>
+    <div><div class="num">Job 5 · Home care</div><h3>Care Worker – At Home Services</h3><div class="who">BaptistCare · Narellan, Camden &amp; Campbelltown</div></div>
   </div>
-  <ul class="facts"><li>📍 Narellan, about 35 km</li><li>Part time, permanent</li><li>$34.42/hr without a Cert III</li></ul>
-  <p class="quote">"Earn $34.42/hr (unqualified) – $36.23/hr (qualified)."</p>
+  <ul class="facts"><li>📍 Narellan, about 35 km</li><li>Permanent part time</li><li>$34.42/hr without a Cert III</li><li>+ 12% super + travel paid</li></ul>
+  <p class="quote">"$34.42/hr (unqualified) – $36.23/hr (qualified)." They have a pay rate for people without a Cert III.</p>
+  <h4>About the job</h4>
+  <p>BaptistCare is a Christian charity that has been caring for people for over 110 years. You'd visit clients' homes around Camden, Narellan and Campbelltown. A 5-hour shift pays about $172.</p>
   <h4>What you'd do</h4>
-  <p>Visit older people at home and help with showering, dressing, preparing food, light cleaning, reminding them about medication, and driving them to places.</p>
+  <ul>
+    <li>Cleaning around the house</li>
+    <li>Helping with showering and dressing</li>
+    <li>Making food</li>
+    <li>Continence care and medication reminders</li>
+    <li>Driving clients where they need to go</li>
+  </ul>
+  <h4>Hours</h4>
+  <p>At least four days a week, and Fridays are a must. They say they can fit school-friendly hours.</p>
+  <h4>Training &amp; perks</h4>
+  <ul>
+    <li>An orientation program with buddy shifts, where you work alongside an experienced carer</li>
+    <li>Your own supervisor, and a work phone for rosters and care plans</li>
+    <li>Salary packaging, car leasing, wellbeing programs and shop discounts</li>
+  </ul>
   <h4>What you'll need</h4>
-  <ul><li>A full (unrestricted) driver's licence and a reliable car</li><li>At least four days a week, and Fridays are a must</li></ul>
+  <ul>
+    <li>A full (unrestricted) driver's licence and a reliable car</li>
+    <li>To be comfortable using a smartphone, apps and email</li>
+  </ul>
   <a class="btn" href="https://au.seek.com/job/96169672" target="_blank" rel="noopener">Read the full ad &amp; apply →</a>
 </article>
 
 <article class="job">
   <div class="head">
     <div class="logo"><img src="logos/opal.svg" alt="Opal HealthCare logo"></div>
-    <div><div class="num">Job 6</div><h3>Pathway Carer (trainee)</h3><div class="who">Opal HealthCare · Ashfield Terrace care home</div></div>
+    <div><div class="num">Job 6 · Nursing home traineeship</div><h3>Pathway Carer</h3><div class="who">Opal HealthCare · Ashfield Terrace care home</div></div>
   </div>
-  <ul class="facts"><li>📍 Ashfield, about 45 km</li><li>Permanent</li><li>Care home, no car needed</li></ul>
-  <p class="quote">"Full training provided": you learn on the job and work towards your Certificate III. No previous experience needed.</p>
+  <ul class="facts"><li>📍 Ashfield, about 45 km</li><li>Full time, Mon–Fri mornings</li><li>No car needed</li><li>Pay: ask them</li></ul>
+  <p class="quote">"No previous aged care experience is required." You learn on the job and work towards your Certificate III.</p>
+  <h4>About the job</h4>
+  <p>Opal is one of Australia's biggest aged care providers. This is a trainee job: you work in the nursing home, they pay for your study, and you get a <strong>permanent carer job</strong> once you finish.</p>
   <h4>What you'd do</h4>
-  <p>Work in a nursing home helping residents with daily care, such as getting up, washing, dressing and meals, while you train.</p>
+  <ul>
+    <li>Help residents with everyday living, safely and respectfully</li>
+    <li>Spend time with residents and get to know them</li>
+    <li>Help with meals, laundry and keeping their rooms nice</li>
+    <li>Work alongside experienced carers while you learn</li>
+  </ul>
+  <h4>Hours</h4>
+  <p>Monday to Friday, morning shifts.</p>
   <h4>What you'll need</h4>
-  <ul><li>The full ad lists the checks they need</li><li>You can get there by train from Kingswood, changing at Strathfield</li></ul>
-  <a class="btn" href="https://au.jora.com/job/Pathway-Carer-5a87ae9acd526eff06cb8a81b2cbfd4c" target="_blank" rel="noopener">Read the full ad &amp; apply →</a>
+  <ul>
+    <li>The right to work in Australia</li>
+    <li>To pass a medical check, a police check and an NDIS check</li>
+    <li>A positive attitude and a willingness to learn</li>
+  </ul>
+  <p class="note">It's a long trip from Kingswood: train with a change at Strathfield, roughly 1 hour 15 minutes each way. Early morning starts would make that harder.</p>
+  <a class="btn" href="https://au.seek.com/job/95946038" target="_blank" rel="noopener">Read the full ad &amp; apply →</a>
 </article>
 
 <article class="job">
   <div class="head">
     <div class="logo"><img src="logos/hammondcare.svg" alt="HammondCare logo"></div>
-    <div><div class="num">Job 7</div><h3>Care Worker – Overnight Respite Cottage</h3><div class="who">HammondCare · Wahroonga or Terrey Hills</div></div>
+    <div><div class="num">Job 7 · Respite cottage</div><h3>Care Worker – Overnight Respite Cottage</h3><div class="who">HammondCare · Wahroonga &amp; Terrey Hills</div></div>
   </div>
-  <ul class="facts"><li>📍 Wahroonga, about 50 km</li><li>Part time</li><li>$32.91 – $36.50/hr + loading + super</li></ul>
+  <ul class="facts"><li>📍 Wahroonga, about 50 km</li><li>Part time</li><li>$32.91 – $36.50/hr</li><li>+ penalties + super</li></ul>
   <p class="quote">"No experience required with comprehensive paid training and ongoing support."</p>
+  <h4>About the job</h4>
+  <p>HammondCare is a Christian not-for-profit that has done aged and dementia care for over 90 years. Their respite cottages are small homes where older people stay for up to 10 nights so their family carers can have a break.</p>
   <h4>What you'd do</h4>
-  <p>Look after older people having a short stay at a small respite cottage: grooming, hygiene, personal care and keeping notes. Includes overnight shifts.</p>
+  <ul>
+    <li>Personal care, including grooming and hygiene</li>
+    <li>Follow each guest's care plan</li>
+    <li>Look after guests during overnight and longer stays</li>
+    <li>Help guests stay as independent as they can</li>
+    <li>Write short notes about each guest's care</li>
+  </ul>
+  <h4>Hours</h4>
+  <p>A mix of mornings (7:15am–2:45pm), afternoons (2:45–9:45pm) and nights (9:30pm–7:45am).</p>
+  <h4>Perks</h4>
+  <ul>
+    <li>Salary packaging up to $15,900, plus $2,650 for meals and entertainment</li>
+    <li>Fitness Passport and free counselling (EAP)</li>
+    <li>The option to buy extra annual leave</li>
+    <li>Help to get your Cert III if you want it</li>
+  </ul>
   <h4>What you'll need</h4>
-  <ul><li>Driver's licence and an insured, reliable car</li><li>Police check and a health assessment before starting</li></ul>
-  <a class="btn" href="https://au.seek.com/job/95956459" target="_blank" rel="noopener">Read the Wahroonga ad &amp; apply →</a>
-  <a class="btn alt" href="https://au.seek.com/job/95956424" target="_blank" rel="noopener">Terrey Hills version of the same job</a>
+  <ul>
+    <li>A driver's licence and an insured, reliable car</li>
+    <li>To be comfortable on a smartphone and a computer</li>
+    <li>A criminal record check, reference checks and a health assessment</li>
+    <li>A First Aid certificate would help, but isn't a must</li>
+  </ul>
+  <a class="btn" href="https://au.seek.com/job/95956459" target="_blank" rel="noopener">Read the full ad &amp; apply →</a>
 </article>
 
-<h2>Paid traineeships (further away)</h2>
-<p>Ternary pays you $34 an hour while you work <em>and</em> pays for your Cert III study. They're further away, but worth knowing about because they're designed for beginners.</p>
-
-<article class="job">
-  <div class="head">
-    <div class="logo dark"><img src="logos/ternary.png" alt="Ternary logo"></div>
-    <div><div class="num">Job 8</div><h3>Trainee Aged Care Worker – Home Care</h3><div class="who">Ternary · St George area</div></div>
-  </div>
-  <ul class="facts"><li>📍 St George, about 55 km</li><li>Part time</li><li>$34/hr</li></ul>
-  <p class="quote">"No experience required", with on-the-job training and paid study for the Certificate III in Individual Support.</p>
-  <h4>What you'd do</h4>
-  <p>Visit older people at home and help with personal care and daily tasks, with buddy shifts while you learn.</p>
-  <h4>What you'll need</h4>
-  <ul><li>NSW driver's licence and a reliable car</li><li>COVID-19 vaccination</li></ul>
-  <a class="btn" href="https://au.jora.com/job/Aged-Care-Worker-0ccf658de009668cc4e345ee21c597ff" target="_blank" rel="noopener">Read the full ad &amp; apply →</a>
-</article>
-
-<article class="job">
-  <div class="head">
-    <div class="logo dark"><img src="logos/ternary.png" alt="Ternary logo"></div>
-    <div><div class="num">Job 9</div><h3>Trainee Community Aged Care Worker</h3><div class="who">Ternary · North Sydney area</div></div>
-  </div>
-  <ul class="facts"><li>📍 North Sydney, about 55 km</li><li>Part time</li><li>$34/hr</li></ul>
-  <p class="quote">"No experience required", with on-the-job training and study support.</p>
-  <h4>What you'd do</h4>
-  <p>The same as Job 8: home care for older people while you train for your Cert III.</p>
-  <h4>What you'll need</h4>
-  <ul><li>NSW driver's licence and a reliable car</li><li>COVID-19 vaccination</li></ul>
-  <a class="btn" href="https://au.jora.com/job/Community-Aged-Care-Worker-8ff120bebda2ec8b34a5d3a117a07050" target="_blank" rel="noopener">Read the full ad &amp; apply →</a>
-</article>
-
-<article class="job">
-  <div class="head">
-    <div class="logo dark"><img src="logos/ternary.png" alt="Ternary logo"></div>
-    <div><div class="num">Job 10</div><h3>Trainee Aged Care Worker – Home Care</h3><div class="who">Ternary · Bondi Junction</div></div>
-  </div>
-  <ul class="facts"><li>📍 Bondi Junction, about 65 km</li><li>Part time</li><li>$34/hr</li></ul>
-  <p class="quote">"No experience needed, on-the-job training", and the training is paid.</p>
-  <h4>What you'd do</h4>
-  <p>The same as Job 8, in the eastern suburbs.</p>
-  <h4>What you'll need</h4>
-  <ul><li>NSW driver's licence</li></ul>
-  <a class="btn" href="https://au.jora.com/job/Aged-Care-Worker-3b71ed822f51074b0d651def3231045c" target="_blank" rel="noopener">Read the full ad &amp; apply →</a>
-</article>
+<h2>Want a lot more choice?</h2>
+<div class="box">
+  <p>Most carer jobs around Penrith ask for a <strong>Cert III in Individual Support</strong>. Once you have it, dozens more jobs open up near home.</p>
+  <ul>
+    <li>It's often <strong>free</strong> under Fee-Free TAFE in NSW, and TAFE NSW has a campus right in Kingswood (Nepean).</li>
+    <li>It takes about 6 to 12 months, and includes a work placement in a real aged care home.</li>
+    <li>You could start one of the jobs above and study at the same time.</li>
+  </ul>
+  <a class="btn alt" href="https://www.tafensw.edu.au/fee-free" target="_blank" rel="noopener">See Fee-Free TAFE NSW courses</a>
+</div>
 
 <div class="box">
   <strong>Before you apply</strong>
   <ul>
-    <li>Have a short résumé ready. Any work looking after family, kids or customers counts as caring experience, so put it in.</li>
+    <li>Have a short résumé ready. Looking after family, kids or customers all counts as caring experience, so put it in.</li>
     <li>When they ask why you want the job, a simple honest answer is best: you like helping people and want to learn.</li>
-    <li>Ask each place: "Will you help me get my Cert III?" Many will, for free.</li>
+    <li>Ask each place: "Will you help me get my Cert III?" Many will, and some for free.</li>
   </ul>
 </div>
 
